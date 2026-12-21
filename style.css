@@ -1,0 +1,57 @@
+:root {
+  --bg: #f3f5f9;
+  --surface: #ffffff;
+  --ink: #1a2138;
+  --slate: #5e6882;
+  --line: #dde2ea;
+  --blue: #1e6fd9;
+  --blue-text: #1858b0;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0e1219;
+    --surface: #171c25;
+    --ink: #f2f4f8;
+    --slate: #a9b1c2;
+    --line: #2c3442;
+    --blue-text: #7db5f5;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+a { color: var(--blue-text); }
+.wrap { max-width: 720px; margin: 0 auto; padding: 0 16px; }
+header.bar { padding: 20px 0; }
+header.bar .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.brand { display: flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; font-weight: 700; font-size: 19px; }
+.brand img { width: 36px; height: 36px; border-radius: 9px; }
+nav a { margin-left: 16px; text-decoration: none; font-weight: 600; font-size: 15px; }
+main { padding-bottom: 48px; }
+.hero { text-align: center; padding: 32px 0 8px; }
+.hero img { width: 112px; height: 112px; border-radius: 26px; box-shadow: 0 10px 30px rgba(30, 111, 217, 0.25); }
+h1 { font-size: 34px; line-height: 1.2; margin: 20px 0 8px; letter-spacing: -0.02em; }
+.lead { color: var(--slate); font-size: 19px; margin: 0 auto 8px; max-width: 34em; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 8px 24px; margin: 24px 0; }
+.card h2 { font-size: 21px; margin: 20px 0 4px; }
+.card h3 { font-size: 17px; margin: 18px 0 2px; }
+.card p, .card li { color: var(--ink); }
+.card ul { padding-left: 20px; }
+.muted { color: var(--slate); font-size: 15px; }
+.features { list-style: none; padding: 0; margin: 8px 0 16px; }
+.features li { padding: 12px 0; border-top: 1px solid var(--line); }
+.features li:first-child { border-top: 0; }
+.features strong { display: block; }
+footer { border-top: 1px solid var(--line); padding: 20px 0 32px; color: var(--slate); font-size: 14px; }
+footer a { margin-right: 16px; }
+@media (max-width: 480px) {
+  h1 { font-size: 28px; }
+  .card { padding: 4px 18px; border-radius: 16px; }
+  nav a { margin-left: 12px; }
+}
